@@ -4,8 +4,8 @@ Here you will find all the detail you need to understand this repository.
 
 Help pages:
 
-* [What is "slamjunk"](about)
-* [Using slamjunk](using)
-* [Discoveries through use](discoveries)
+* [What is "slamjunk"](About)
+* [Using slamjunk](Using)
+* [Discoveries through use](Discoveries)
 
 
